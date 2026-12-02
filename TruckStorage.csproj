@@ -4,28 +4,19 @@
     <AssemblyName>TruckStorage</AssemblyName>
     <LangVersion>latest</LangVersion>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
-    <RepoManaged>C:\Program Files (x86)\Steam\steamapps\common\REPO\REPO_Data\Managed</RepoManaged>
-    <BepInExCore>C:\Users\Moongetsu\AppData\Roaming\Thunderstore Mod Manager\DataFolder\REPO\profiles\Repo Light\BepInEx\core</BepInExCore>
+    <RestoreAdditionalProjectSources>
+      https://api.nuget.org/v3/index.json;
+      https://nuget.bepinex.dev/v3/index.json
+    </RestoreAdditionalProjectSources>
   </PropertyGroup>
 
   <ItemGroup>
-    <Reference Include="BepInEx"><HintPath>$(BepInExCore)\BepInEx.dll</HintPath></Reference>
-    <Reference Include="0Harmony"><HintPath>$(BepInExCore)\0Harmony.dll</HintPath></Reference>
-    <Reference Include="Assembly-CSharp"><HintPath>$(RepoManaged)\Assembly-CSharp.dll</HintPath></Reference>
-    <Reference Include="PhotonUnityNetworking"><HintPath>$(RepoManaged)\PhotonUnityNetworking.dll</HintPath></Reference>
-    <Reference Include="PhotonRealtime"><HintPath>$(RepoManaged)\PhotonRealtime.dll</HintPath></Reference>
-    <Reference Include="UnityEngine"><HintPath>$(RepoManaged)\UnityEngine.dll</HintPath></Reference>
-    <Reference Include="UnityEngine.CoreModule"><HintPath>$(RepoManaged)\UnityEngine.CoreModule.dll</HintPath></Reference>
-    <Reference Include="UnityEngine.InputLegacyModule"><HintPath>$(RepoManaged)\UnityEngine.InputLegacyModule.dll</HintPath></Reference>
-    <Reference Include="UnityEngine.JSONSerializeModule"><HintPath>$(RepoManaged)\UnityEngine.JSONSerializeModule.dll</HintPath></Reference>
-    <Reference Include="UnityEngine.PhysicsModule"><HintPath>$(RepoManaged)\UnityEngine.PhysicsModule.dll</HintPath></Reference>
-    <Reference Include="UnityEngine.TextRenderingModule"><HintPath>$(RepoManaged)\UnityEngine.TextRenderingModule.dll</HintPath></Reference>
-    <Reference Include="UnityEngine.UI"><HintPath>$(RepoManaged)\UnityEngine.UI.dll</HintPath></Reference>
-    <Reference Include="Unity.TextMeshPro"><HintPath>$(RepoManaged)\Unity.TextMeshPro.dll</HintPath></Reference>
+    <PackageReference Include="BepInEx.Core" Version="5.*" ExcludeAssets="runtime" />
+    <PackageReference Include="R.E.P.O.GameLibs.Steam" Version="0.4.4-ngd.0" ExcludeAssets="runtime" />
   </ItemGroup>
 
   <ItemGroup>
-    <EmbeddedResource Include="assets\models\truck_storage_tray.obj" />
-    <EmbeddedResource Include="assets\models\truck_storage_tray.mtl" />
+    <EmbeddedResource Include="assets/models/truck_storage_tray.obj" />
+    <EmbeddedResource Include="assets/models/truck_storage_tray.mtl" />
   </ItemGroup>
 </Project>

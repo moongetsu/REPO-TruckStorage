@@ -588,7 +588,7 @@ public class Plugin : BaseUnityPlugin
                     var rb = obj.GetComponent<Rigidbody>();
                     if (rb != null)
                     {
-                        rb.linearVelocity = Vector3.zero;
+                        rb.velocity = Vector3.zero;
                         rb.angularVelocity = Vector3.zero;
                     }
                 }

@@ -62,7 +62,7 @@
 
 ## 🔧 Building from Source
 
-Change the `RepoManaged` and `BepInExCore` paths in `TruckStorage.csproj` to match your PC, then run:
+No local game files needed. Just run:
 
 ```bash
 dotnet build -c Release
