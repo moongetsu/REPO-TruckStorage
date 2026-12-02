@@ -16,6 +16,25 @@
 
 ---
 
+## 📸 Screenshots
+
+| Stored Orbs (`$9,100` live readout) | Angled View |
+| :---: | :---: |
+| ![Stored Orbs Front](https://raw.githubusercontent.com/moongetsu/REPO-TruckStorage/main/assets/screenshots/tray-orbs-front.jpg) | ![Stored Orbs Top](https://raw.githubusercontent.com/moongetsu/REPO-TruckStorage/main/assets/screenshots/tray-orbs-top.jpg) |
+
+| Truck Placement | Rusty Texture Close-up |
+| :---: | :---: |
+| ![Truck Placement](https://raw.githubusercontent.com/moongetsu/REPO-TruckStorage/main/assets/screenshots/tray-empty-truck.jpg) | ![Close-up](https://raw.githubusercontent.com/moongetsu/REPO-TruckStorage/main/assets/screenshots/tray-empty-closeup.jpg) |
+
+<details>
+<summary>Blender 3D Model</summary>
+
+![Blender Model](https://raw.githubusercontent.com/moongetsu/REPO-TruckStorage/main/assets/screenshots/blender-model.jpg)
+
+</details>
+
+---
+
 ## 🚀 Features
 
 - **Keep Loot Between Levels:** Leftover valuables and enemy orbs in the truck are saved when you leave a level and placed back in the truck on the next map with the same value
