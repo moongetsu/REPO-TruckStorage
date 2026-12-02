@@ -1,0 +1,9 @@
+{
+  "name": "TruckStorage",
+  "version_number": "1.2.0",
+  "website_url": "https://github.com/moongetsu/REPO-TruckStorage",
+  "description": "Keep leftover valuables and enemy orbs in your truck between levels, with a rusty 3D storage tray, live $ display, and break protection.",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2100"
+  ]
+}
