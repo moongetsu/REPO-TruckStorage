@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <AssemblyName>TruckStorage</AssemblyName>
+    <LangVersion>latest</LangVersion>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <RepoManaged>C:\Program Files (x86)\Steam\steamapps\common\REPO\REPO_Data\Managed</RepoManaged>
+    <BepInExCore>C:\Users\Moongetsu\AppData\Roaming\Thunderstore Mod Manager\DataFolder\REPO\profiles\Repo Light\BepInEx\core</BepInExCore>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="BepInEx"><HintPath>$(BepInExCore)\BepInEx.dll</HintPath></Reference>
+    <Reference Include="0Harmony"><HintPath>$(BepInExCore)\0Harmony.dll</HintPath></Reference>
+    <Reference Include="Assembly-CSharp"><HintPath>$(RepoManaged)\Assembly-CSharp.dll</HintPath></Reference>
+    <Reference Include="PhotonUnityNetworking"><HintPath>$(RepoManaged)\PhotonUnityNetworking.dll</HintPath></Reference>
+    <Reference Include="PhotonRealtime"><HintPath>$(RepoManaged)\PhotonRealtime.dll</HintPath></Reference>
+    <Reference Include="UnityEngine"><HintPath>$(RepoManaged)\UnityEngine.dll</HintPath></Reference>
+    <Reference Include="UnityEngine.CoreModule"><HintPath>$(RepoManaged)\UnityEngine.CoreModule.dll</HintPath></Reference>
+    <Reference Include="UnityEngine.InputLegacyModule"><HintPath>$(RepoManaged)\UnityEngine.InputLegacyModule.dll</HintPath></Reference>
+    <Reference Include="UnityEngine.JSONSerializeModule"><HintPath>$(RepoManaged)\UnityEngine.JSONSerializeModule.dll</HintPath></Reference>
+    <Reference Include="UnityEngine.PhysicsModule"><HintPath>$(RepoManaged)\UnityEngine.PhysicsModule.dll</HintPath></Reference>
+    <Reference Include="UnityEngine.TextRenderingModule"><HintPath>$(RepoManaged)\UnityEngine.TextRenderingModule.dll</HintPath></Reference>
+    <Reference Include="UnityEngine.UI"><HintPath>$(RepoManaged)\UnityEngine.UI.dll</HintPath></Reference>
+    <Reference Include="Unity.TextMeshPro"><HintPath>$(RepoManaged)\Unity.TextMeshPro.dll</HintPath></Reference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="truck_storage_tray.obj" />
+    <EmbeddedResource Include="truck_storage_tray.mtl" />
+  </ItemGroup>
+</Project>
