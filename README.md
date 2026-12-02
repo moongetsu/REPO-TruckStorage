@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="thunderstore/icon.png" width="96" alt="TruckStorage"/>
+  <img src="https://raw.githubusercontent.com/moongetsu/REPO-TruckStorage/main/thunderstore/icon.png" width="96" alt="TruckStorage"/>
   <br />
   R.E.P.O. TruckStorage
 </h1>
