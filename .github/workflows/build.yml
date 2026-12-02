@@ -49,7 +49,7 @@ jobs:
           Copy-Item "README.md" "$stage/README.md" -Force
           Copy-Item "LICENSE" "$stage/LICENSE" -Force
 
-          $zipPath = "artifacts/TruckStorage-v$version-Thunderstore.zip"
+          $zipPath = "artifacts/Moongetsu-TruckStorage-$version.zip"
           Compress-Archive -Path "$stage/*" -DestinationPath $zipPath -Force
           Write-Host "Packaged: $zipPath"
 
