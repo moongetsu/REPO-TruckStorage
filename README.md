@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="icon.png" width="96" alt="TruckStorage"/>
+  <img src="thunderstore/icon.png" width="96" alt="TruckStorage"/>
   <br />
   R.E.P.O. TruckStorage
 </h1>
