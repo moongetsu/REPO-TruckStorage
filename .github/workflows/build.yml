@@ -41,9 +41,9 @@ jobs:
           $manifest = Get-Content thunderstore/manifest.json -Raw | ConvertFrom-Json
           $version = $manifest.version_number
           $stage = "artifacts/package"
-          New-Item -ItemType Directory -Force "$stage/plugins" | Out-Null
+          New-Item -ItemType Directory -Force "$stage/BepInEx/plugins" | Out-Null
 
-          Copy-Item "bin/Release/netstandard2.1/TruckStorage.dll" "$stage/plugins/TruckStorage.dll" -Force
+          Copy-Item "bin/Release/netstandard2.1/TruckStorage.dll" "$stage/BepInEx/plugins/TruckStorage.dll" -Force
           Copy-Item "thunderstore/manifest.json" "$stage/manifest.json" -Force
           Copy-Item "thunderstore/icon.png" "$stage/icon.png" -Force
           Copy-Item "README.md" "$stage/README.md" -Force
