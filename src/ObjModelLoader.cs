@@ -337,7 +337,7 @@ internal static class ObjModelLoader
         mesh.subMeshCount = matOrder.Count;
 
         var mats = new Material[matOrder.Count];
-        Shader fallback = Shader.Find("Universal Render Pipeline/Lit") ?? Shader.Find("Standard");
+        Shader fallback = Shader.Find("Universal Render Pipeline/Lit") ?? Shader.Find("Standard") ?? Shader.Find("Sprites/Default");
         for (int i = 0; i < matOrder.Count; i++)
         {
             mesh.SetTriangles(submeshTris[matOrder[i]], i);
@@ -348,6 +348,30 @@ internal static class ObjModelLoader
         var go = new GameObject(name);
         go.AddComponent<MeshFilter>().sharedMesh = mesh;
         go.AddComponent<MeshRenderer>().sharedMaterials = mats;
+        var owner = go.AddComponent<ObjResourceOwner>();
+        owner.Mesh = mesh;
+        owner.Materials = mats;
         return go;
+    }
+}
+
+internal sealed class ObjResourceOwner : MonoBehaviour
+{
+    public Mesh? Mesh;
+    public Material[]? Materials;
+
+    private void OnDestroy()
+    {
+        if (Mesh != null) Destroy(Mesh);
+        if (Materials != null)
+        {
+            foreach (var m in Materials)
+            {
+                if (m == null) continue;
+                if (m.HasProperty("_MainTex") && m.mainTexture is Texture2D tex)
+                    Destroy(tex);
+                Destroy(m);
+            }
+        }
     }
 }

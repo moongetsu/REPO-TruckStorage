@@ -14,7 +14,7 @@ using UnityEngine;
 
 namespace TruckStorage;
 
-[BepInPlugin("com.moongetsu.truckstorage", "TruckStorage", "1.2.0")]
+[BepInPlugin("com.moongetsu.truckstorage", "TruckStorage", "1.2.1")]
 public class Plugin : BaseUnityPlugin
 {
     internal static ManualLogSource Log = null!;
@@ -729,6 +729,7 @@ internal static class LeaveToMainMenuPatch
 {
     static void Prefix()
     {
+        Plugin.Instance?.StopAllCoroutines();
         Plugin.StoredValuables.Clear();
         Plugin.ResetCaptureFlag();
     }

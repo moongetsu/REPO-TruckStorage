@@ -1,0 +1,33 @@
+[config]
+schemaVersion = "0.0.1"
+
+[package]
+namespace = "Moongetsu"
+name = "TruckStorage"
+versionNumber = "1.2.1"
+description = "Keep leftover valuables and enemy orbs in your truck between levels, with a rusty 3D storage tray, live $ display, and break protection."
+websiteUrl = "https://github.com/moongetsu/REPO-TruckStorage"
+containsNsfwContent = false
+
+[package.dependencies]
+BepInEx-BepInExPack = "5.4.2305"
+
+[build]
+icon = "./icon.png"
+readme = "../README.md"
+outdir = "../artifacts"
+
+[[build.copy]]
+source = "../bin/Release/netstandard2.1/TruckStorage.dll"
+target = "BepInEx/plugins/TruckStorage.dll"
+
+[[build.copy]]
+source = "../LICENSE"
+target = "LICENSE"
+
+[publish]
+repository = "https://thunderstore.io"
+communities = [ "repo" ]
+
+[publish.categories]
+repo = [ "items", "misc", "mods" ]
